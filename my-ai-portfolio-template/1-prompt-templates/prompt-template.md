@@ -1,19 +1,19 @@
-# Prompt 01: <short title>
+# Prompt 01: prompt_structure
 
 **Task:** what I wanted the AI to do
 
 ## Weak prompt (before)
 ```
-paste the original prompt here
+what is photosynthess
 ```
 
 ## Improved prompt (after)
 ```
-ROLE:
-TASK:
-CONTEXT:
-INSTRUCTIONS / CONSTRAINTS:
-FORMAT / AUDIENCE / TONE:
+ROLE: you are the biology teacher
+TASK: explain photosynthesis
+CONTEXT: student is struggling in biology
+INSTRUCTIONS : in five bullet points
+FORMAT / AUDIENCE / TONE: taecher tone
 ```
 
 ## Scores (1 to 5)
